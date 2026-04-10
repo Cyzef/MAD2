@@ -1,0 +1,117 @@
+{
+   "checksum": "cfc1a4e2f0b8b67ea766cdef470aa84a",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13339943885859535",
+            "date_last_used": "13404247791771631",
+            "guid": "c1c7512a-356b-4815-941d-d80755a348d7",
+            "id": "7",
+            "name": "Gmail",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://accounts.google.com/b/0/AddMailService",
+            "visit_count": 2
+         }, {
+            "date_added": "13339943885861051",
+            "date_last_used": "13389870147305025",
+            "guid": "e57de09e-65cb-4184-b0af-1174935fa45a",
+            "id": "8",
+            "name": "YouTube",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://youtube.com/",
+            "visit_count": 1
+         }, {
+            "date_added": "13339943885861871",
+            "date_last_used": "0",
+            "guid": "b9c97571-a35c-4803-849e-db8625e9fd02",
+            "id": "9",
+            "name": "Maps",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://maps.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13342727307345457",
+            "date_last_used": "0",
+            "guid": "a4e64012-b937-4382-83bf-f5d2808a14fa",
+            "id": "10",
+            "name": "Configure environment variables - Cloud FunctionsGoogle Cloudhttps://cloud.google.com › ... › Documentation",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://cloud.google.com/functions/docs/configuring/env-var",
+            "visit_count": 0
+         }, {
+            "date_added": "13345489106255750",
+            "date_last_used": "0",
+            "guid": "47c0c136-0f4b-4588-b75a-6bd66e092589",
+            "id": "11",
+            "name": "👍",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://fonts.gstatic.com/s/e/notoemoji/15.0/1f44d/512.png=s48",
+            "visit_count": 0
+         } ],
+         "date_added": "13420192334941375",
+         "date_last_used": "0",
+         "date_modified": "13345489106255750",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13350661724698016",
+            "date_last_used": "0",
+            "guid": "2d351927-8343-4362-b104-ba209457d7f3",
+            "id": "12",
+            "name": "Self Service",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://g21.tcsion.com/SelfServices/home?urn=61620225",
+            "visit_count": 0
+         } ],
+         "date_added": "13420192334941375",
+         "date_last_used": "0",
+         "date_modified": "13350661724698016",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13420192334941375",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13420192334941375",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCGwfEXGdAQAAKg4QABgBIAAoBjAAOABAABIAKhhGbkRaTUtueDhJaGxuQTNEbVpWUHpBPT1IA6AGDBKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiRmYjM3Nzg2NS0wOWRhLTU5MjItYThiOC0xYTEyNDY4ZjI1YTEYACAAKAAwl8nis6sxOIvP4rOrMUCLz+KzqzFKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASjgEIBRKJAQocd1JCclpMKzZQQTlhdktnak5QN0pYRExjZnZzPRIkODk0MjEyMmYtOTc3My01MTE0LWE0OTAtMDdjY2QzYTA3Yzc2GAAgACgAMNzKvdWbMzikzL3VmzNApMy91ZszShxubXg2NXNRRHZ4SThUZ0VlditBK250dG9TbjQ9WgBlAAAAAMI+AmAAEqwBCAwSpwEKHDFNY2JwK0pWVFhlUit3UHY4TzlLdTJyUUk1TT0SJDJkMzUxOTI3LTgzNDMtNDM2Mi1iMTA0LWJhMjA5NDU3ZDdmMxgAIAAoADC+//ui1DE4vYD8otQxQL2A/KLUMUocbGllQ2JHeDRZalNRKy9sbkh3T0craEcyQUIwPVoeIhxsemdQZ2VHV2hjZzRvcVIvV0EzT1FCdHNaNWs9ZQAAAADCPgJgBRKtAQgLEqgBChxrVDFpSnFoQlJsS0V1N2ZsNW93NnNpMWZkSGM9EiQ0N2MwYzEzNi0wZjRiLTQ1ODgtYjc1YS02YmQ2NmUwOTI1ODkYACAAKAAw5+nh4cUxOK/s4eHFMUCv7OHhxTFKHFhQVVNrS0Q3NkJmUnhid2tPRUUvaWFJSmhPdz1aHyId7ERFd0RxdDFINUN4dk5BQnBTcXFZM0RwZzNtVT1lAAAAAMI+AmAFEq0BCAoSqAEKHE94dFREaC9WMm1TRDBpWVZLNkVxN01kSjBmZz0SJGE0ZTY0MDEyLWI5MzctNDM4Mi04M2JmLWY1ZDI4MDhhMTRmYRgAIAAoADCji+eB1DE49ezh4cUxQPXs4eHFMUocRExJaGRneFIwZGdPQ2JWQnVjd044RTRRT2MwPVofIh3ZdTFuWFgwdndwaHVsaE5uWG0waTlJUlROYmdNPWV1dcRTwj4CYAUSrAEICBKnAQocOC9jbmhaSmpqM0JKMW0rdmp3UVV4WXFzaFpnPRIkZTU3ZGUwOWUtNjVjYi00MTg0LWIwYWYtMTE3NDkzNWZhNDVhGAAgACgAMIy1943mMjjM7OHhxTFAzOzh4cUxShx0cWl4eHZhdmdQV05NaUlRQ3A1bEhuY1JYaG89Wh4iHGRiL3c0OTE3TjZFMjN4cTJYZkhwK3ZOSXJCMD1l/ZyMSsI+AmAFEq0BCAkSqAEKHHBidlZOYkw3UDRMY1VNTllqNDNBVlVEL1pQOD0SJGI5Yzk3NTcxLWEzNWMtNDgwMy04NDllLWRiODYyNWU5ZmQwMhgAIAAoADCli+eB1DE4ye3h4cUxQMnt4eHFMUocbWxqaXFSTm9YU21nMzkrYy9NNHI0bWhjaG40PVofIh2yWVp1S2g1VnF4R2NEY1RKeW8xNjNOK0RaT0dNPWU9bIURwj4CYAUSjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkNWI0NTg1MTQtODZhMS01YWYwLTlkODEtMGZlOGViZTJjNzdiGAAgACgAMJLJ4rOrMTiUzuKzqzFAlM7is6sxShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEqwBCAcSpwEKHCtYQ1BXMVhxR2hkcldDeC83T1E3UDNJWlNhaz0SJGMxYzc1MTJhLTM1NmItNDgxNS05NDFkLWQ4MDc1NWEzNDhkNxgAIAAoADCK693VmzM4mu7h4cUxQJru4eHFMUocbkV0QlQzdlpyZjlibElwWmpWWkl1Q2JxazE4PVoeIhxWamxUZ29MaEZhVVpJK0MyZG9WOUc1YWg4Z289Zdpp3l3CPgJgBRKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiRjMmMyYWM5Yy03NzVmLTVlOWItOWExOC01NTY4NmNkZDIzYTIYACAAKAAwkcnis6sxOO3N4rOrMUDtzeKzqzFKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
